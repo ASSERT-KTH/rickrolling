@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: rickrolling
+repository-code: https://github.com/ASSERT-KTH/rickrolling
+authors:
+- family-names: Baudry
+  given-names: Benoit
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: Exhaustive Survey of Rickrolling in Academic Literature
+  authors:
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2022
+  journal: arXiv
+  doi: 10.48550/arXiv.2204.06826
+  url: https://arxiv.org/abs/2204.06826
+  identifiers:
+  - type: other
+    value: arXiv:2204.06826
